@@ -17,9 +17,9 @@ A full-stack AI-powered application that automates book data collection and enab
 
 ## 📸 Screenshots
 *(Tip: Add your images here after uploading them to a folder named 'screenshots')*
-1. **Dashboard View**
-2. **AI Q&A Interface**
-3. **Automated Scraper in Terminal**
+
+![Dashboard](./screenshots/dash.png)
+![Dashboard](./screenshots/dash1.png)
 
 ## 🚀 Setup & Installation
 
